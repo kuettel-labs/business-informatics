@@ -18,25 +18,49 @@
 
 ## 🤖 Agents & Agent Ecosystem
 - [deed.page — Permanent hosting for agent outputs](https://deed.page/)
-- [x.ai Bot Marketplace — Marketplace for autonomous AI agents](http://x.ai/bot/marketplace)
+- [OpenAny — AI Models, APIs & Skills Marketplace for Agents](https://openany.si/)
+- [FlowHunt — No-code AI agent builder and workflow marketplace](https://flowhunt.io)
+- [AgentOps — AI agent observability and operations platform](https://agentops.ai)
+- [ChatGPT GPT Store — Discover and use custom GPTs](https://chatgpt.com/gpts)
+- [x.ai Bot Marketplace — Marketplace for autonomous AI agents](https://x.ai/bot/marketplace)
+- [x.ai Grok Plugin Marketplace — News and plugin ecosystem](https://x.ai/news/grok-plugin-marketplace)
+- [x.ai Plugin Marketplace repo](https://github.com/xai-org/plugin-marketplace)
 
 ## AI Tool Directories
-- [There's An AI For That (TAAFT)](https://theresanaiforthat.com): Largest standalone directory (thousands of tools). Strong task-based search.
-- [Toolify](https://www.toolify.ai): Huge catalog across many categories.
-- [Futurepedia](https://www.futurepedia.io): Curated list plus educational content.
-- [FutureTools](https://www.futuretools.io): Curated tools with video reviews.
-- [Product Hunt](https://www.producthunt.com): Best for new launches.
-- [Dang.ai](https://dang.ai): AI-focused, organized by use case.
-- [AIxploria](https://aixploria.com): Strong free/freemium focus.
-- [SaaSCity best AI directories list](https://saascity.io/best-ai-directories)
-- [GitHub list of AI tool directories](https://github.com/truvery/ai-tool-directories)
+- [Agent.ai (HubSpot) — AI agent discovery and cataloging hub](https://agent.ai/)
+- [AI Agents Directory — Curated AI agent directory](https://aiagentsdirectory.com/)
+- [AI Agent Store — Marketplace for AI agents and agent tools](https://aiagentstore.ai/)
+- [Smithery — MCP server registry and discovery hub](https://smithery.ai/)
+- [MCP.so — Search and directory for MCP servers](https://mcp.so/)
+- [Glama MCP Registry — Registry for Model Context Protocol servers](https://glama.ai/mcp)
+- [PulseMCP — MCP server directory and catalog](https://pulsemcp.com/)
+- [OpenAny — AI models, APIs, and skills marketplace](https://openany.ai/)
+- [Fetch.ai Agentverse — Agent ecosystem and tool marketplace](https://agentverse.ai/)
+- [SingularityNET — Decentralized AI services and agent marketplace](https://singularitynet.io/)
+- [Autonolas (Olas) — Autonomous agent infrastructure and ecosystem](https://olas.network/)
+- [There's An AI For That (TAAFT) — Largest standalone directory with thousands of tools](https://theresanaiforthat.com)
+- [Futurepedia Agents — Curated AI agents and workflow tools](https://www.futurepedia.io/)
+- [Toolify — Huge catalog across many categories](https://www.toolify.ai)
+- [Futurepedia — Curated list plus educational content](https://www.futurepedia.io)
+- [FutureTools — Curated tools with video reviews](https://www.futuretools.io)
+- [Product Hunt — Best for new launches](https://www.producthunt.com)
+- [Dang.ai — AI-focused, organized by use case](https://dang.ai)
+- [AIxploria — Strong free/freemium focus](https://aixploria.com)
+- [SaaSCity best AI directories list — Broad AI directory roundup](https://saascity.io/best-ai-directories)
+- [GitHub list of AI tool directories — Community-maintained directory list](https://github.com/truvery/ai-tool-directories)
 
-### Microsoft-relevant
-- [Microsoft Foundry model catalog](https://ai.azure.com/catalog)
-- [Microsoft Marketplace](https://marketplace.microsoft.com)
-- [Copilot Studio docs](https://learn.microsoft.com/microsoft-copilot-studio/)
-- [Power Platform connector reference](https://learn.microsoft.com/connectors/connector-reference/)
-- [Hugging Face](https://huggingface.co)
+## 🛍️ AI Marketplaces
+- [AWS Marketplace — Enterprise AI, ML, and data services marketplace](https://aws.amazon.com/marketplace/)
+- [Google Cloud Marketplace — Cloud software and AI solutions catalog](https://cloud.google.com/marketplace)
+- [Kore.ai Marketplace — Conversational AI and agent platform marketplace](https://marketplace.kore.ai/)
+- [Microsoft AppSource — Microsoft ecosystem app and AI extension catalog](https://appsource.microsoft.com/)
+- [Microsoft Foundry model catalog — Azure AI model catalog and deployment catalog](https://ai.azure.com/catalog)
+- [Microsoft Marketplace — Broad Microsoft software and cloud marketplace](https://marketplace.microsoft.com)
+- [Relevance AI — AI workflows, agents, and data platform marketplace](https://relevanceai.com/)
+- [Salesforce AppExchange — Salesforce apps and AI-powered business extensions](https://appexchange.salesforce.com/)
+- [Hugging Face — Open model hub, datasets, and AI tooling ecosystem](https://huggingface.co)
+- [Copilot Studio docs — Microsoft Copilot Studio documentation and connectors](https://learn.microsoft.com/microsoft-copilot-studio/)
+- [Power Platform connector reference — Reference catalog for Power Platform connectors](https://learn.microsoft.com/connectors/connector-reference/)
 
 ## 🔧 Automation & AI Builder Community
 - [Agentic AI Community — Agentic AI Discussions](https://community.deeplearning.ai/)

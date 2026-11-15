@@ -1,5 +1,4 @@
 # Phase 1 - Legal Entity Setup
-
 ## Step 1 - Create Legal Entity
 
 Navigate to:
@@ -26,17 +25,6 @@ Musterstrasse 1
 1234 Musterstadt
 Switzerland
 ```
-Save the record.
-
----
-
-# Step 2 - Verify Company
-
-Confirm:
-
-```text
-KLAB appears in the company selector.
-```
 
 Switch into:
 
@@ -46,9 +34,7 @@ KLAB
 
 ---
 
-# Phase 2 - Fiscal Calendar
-
-## Step 3 - Create Fiscal Calendar
+## Step 2 - Create Fiscal Calendar
 
 Navigate to:
 
@@ -69,7 +55,7 @@ Save.
 
 ---
 
-## Step 4 - Create Fiscal Year
+### Create Fiscal Year
 
 Generate:
 
@@ -90,10 +76,23 @@ Period 13 Closing
 ```
 
 ---
+## Step 3 - Create/Reuse Chart of Accounts
 
-# Phase 3 - Ledger Setup
+Navigate to:
 
-## Step 5 - Configure Ledger
+```text
+General ledger
+→ Chart of accounts
+```
+
+Setup:
+```text
+Main accounts
+Account categories
+```
+---
+
+## Step 4 - Configure Ledger
 
 Navigate to:
 
@@ -115,7 +114,7 @@ Reporting currency  : CHF
 
 ---
 
-## Step 6 - Configure Account Structures
+### Configure Account Structures
 
 The account structure defines 
 - Which dimensions can be used 
@@ -153,7 +152,7 @@ This means KLAB can support both:
 
 ---
 
-# Phase 4 - Financial Dimensions
+## Step 5 - Financial Dimensions
 
 Because the account structures use:
 - BusinessUnit
@@ -164,7 +163,7 @@ we need to create dimension values before posting transactions because the accou
 - Balance Sheet (MainAccount-BusinessUnit-Department)
 - Profit & Loss (MainAccount-BusinessUnit-Department-CostCenter-ItemGroup)
 
-## Step 7 - Verify Financial Dimensions
+### Verify Financial Dimensions
 
 Navigate to:
 
@@ -185,7 +184,7 @@ CostCenter
 
 Examples discovered:
 
-### BusinessUnit
+#### BusinessUnit
 
 ```text
 001 Home
@@ -195,7 +194,7 @@ Examples discovered:
 005 Electronics
 ```
 
-### Department
+#### Department
 
 ```text
 022 Sales & Marketing
@@ -205,7 +204,7 @@ Examples discovered:
 026 Human Resources
 ```
 
-### CostCenter
+#### CostCenter
 
 ```text
 010 Production
@@ -216,9 +215,41 @@ Examples discovered:
 ```
 ---
 
-# Phase 5 - Journal Setup
+## Step 6 - Set Up Number Sequences with the Wizard
 
-## Step 8 - Create Journal Name
+Navigate to:
+
+```text
+Organization administration
+→ Number sequences
+→ Number sequences
+```
+
+Select **Generate** to open the number sequence wizard. Generate the missing sequence for the general journal batch number reference used in Step 10.
+
+In the wizard:
+
+1. Select the applicable area and reference for General ledger.
+2. Choose a scope appropriate for the reference. Use KLAB's company/legal entity scope for company-specific numbering when available.
+3. Configure the sequence code and format. For the journal batch number in this guide, use a KLAB-prefixed format such as:
+
+   ```text
+   KLAB-######
+   ```
+
+4. Complete the wizard, then verify the generated sequence is assigned to the journal batch number reference. If it is not assigned automatically, select it in the General ledger number sequence parameters.
+
+The wizard creates number sequences for references; it does not assign the voucher series on the journal name. Keep the **Gene_704** voucher series assignment in Step 9 separate.
+
+Verify the sequence by creating the general journal in Step 10. The expected batch number is:
+
+```text
+KLAB-000001
+```
+
+---
+
+## Step 7 - Create Journal Name
 
 Navigate to:
 
@@ -239,7 +270,7 @@ Account type : Ledger
 
 ---
 
-## Step 9 - Assign Voucher Series
+### Assign Voucher Series
 
 Voucher Series selected:
 
@@ -260,9 +291,7 @@ Save.
 
 ---
 
-# Phase 6 - Validate Financial Setup
-
-## Step 10 - Create First General Journal
+### - Create First General Journal
 
 Navigate to:
 
@@ -292,3 +321,123 @@ Success criteria:
 ✅ Voucher sequence works  
 ✅ Ledger setup complete  
 ✅ KLAB company operational
+---
+
+## Step 8 - Create Site
+
+Navigate to:
+
+```text
+Inventory management
+→ Setup
+→ Inventory breakdown
+→ Sites
+```
+
+Create:
+
+```text
+Site ID : CH01
+Name    : Musterstadt Plant
+```
+
+Optional address:
+
+```text
+Kuettel Labs AG
+Musterstrasse 1
+1234 Musterstadt
+Switzerland
+```
+
+Save.
+
+---
+
+## Step 9 - Create the Main Warehouse
+
+### Objective
+
+Create the primary warehouse for the KLAB manufacturing site.
+
+Current site:
+
+```text
+Site ID : CH01
+Name    : Bremgarten Plant
+```
+
+---
+
+### Navigate
+
+```text
+Inventory management
+→ Setup
+→ Inventory breakdown
+→ Warehouses
+```
+
+---
+
+### Create Warehouse
+
+Click:
+
+```text
+New
+```
+
+Enter:
+
+```text
+Warehouse : MAIN
+Name      : Main Warehouse
+Site      : CH01
+```
+
+---
+
+### Recommended Demo Settings
+
+```text
+Use warehouse management processes : No
+Allow negative inventory           : No
+```
+
+Keep other settings at their default values.
+
+---
+
+
+### Expected Result
+
+You should have:
+
+```text
+Warehouse : MAIN
+Name      : Main Warehouse
+Site      : CH01
+```
+
+---
+
+### Target Inventory Structure
+
+```text
+CH01 - Bremgarten Plant
+└── MAIN - Main Warehouse
+```
+
+---
+
+### Validation
+
+Confirm that the warehouse appears in the warehouse list:
+
+```text
+MAIN | Main Warehouse | CH01
+```
+
+---
+

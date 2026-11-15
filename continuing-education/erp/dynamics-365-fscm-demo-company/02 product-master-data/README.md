@@ -1,138 +1,6 @@
-# Kuettel Labs AG (KLAB) - Dynamics 365 Finance & Operations Manufacturing Demo Setup
-
-# Manufacturing Setup
-
-## Step 1 - Create Site
-
-Navigate to:
-
-```text
-Inventory management
-→ Setup
-→ Inventory breakdown
-→ Sites
-```
-
-Create:
-
-```text
-Site ID : CH01
-Name    : Musterstadt Plant
-```
-
-Optional address:
-
-```text
-Kuettel Labs AG
-Musterstrasse 1
-1234 Musterstadt
-Switzerland
-```
-
-Save.
-
----
-
-# Step 9 - Create the Main Warehouse
-
-## Objective
-
-Create the primary warehouse for the KLAB manufacturing site.
-
-Current site:
-
-```text
-Site ID : CH01
-Name    : Bremgarten Plant
-```
-
----
-
-## Navigate
-
-```text
-Inventory management
-→ Setup
-→ Inventory breakdown
-→ Warehouses
-```
-
----
-
-## Create Warehouse
-
-Click:
-
-```text
-New
-```
-
-Enter:
-
-```text
-Warehouse : MAIN
-Name      : Main Warehouse
-Site      : CH01
-```
-
----
-
-## Recommended Demo Settings
-
-```text
-Use warehouse management processes : No
-Allow negative inventory           : No
-```
-
-Keep other settings at their default values.
-
----
-
-## Save
-
-Click:
-
-```text
-Save
-```
-
----
-
-## Expected Result
-
-You should have:
-
-```text
-Warehouse : MAIN
-Name      : Main Warehouse
-Site      : CH01
-```
-
----
-
-## Target Inventory Structure
-
-```text
-CH01 - Bremgarten Plant
-└── MAIN - Main Warehouse
-```
-
----
-
-## Validation
-
-Confirm that the warehouse appears in the warehouse list:
-
-```text
-MAIN | Main Warehouse | CH01
-```
-
----
-
-# Step 10 - Create Item Model Group
-
-
-## Objective
+# Phase 2 - Product Master Data
+## Step 1 - Create Item Model Group
+### Objective
 
 Create an inventory valuation model for Kuettel Labs AG manufacturing products.
 
@@ -153,7 +21,7 @@ KLAB
 
 ---
 
-## Navigate
+### Navigate
 
 ```text
 Inventory management
@@ -164,7 +32,7 @@ Inventory management
 
 ---
 
-## Create Inventory Model Group
+### Create Inventory Model Group
 
 Click:
 
@@ -181,7 +49,7 @@ Name                  : Standard Manufacturing
 
 ---
 
-## Recommended Settings
+### Recommended Settings
 
 Enable:
 
@@ -195,7 +63,7 @@ Post financial inventory    : Yes
 
 ---
 
-## Inventory Valuation Method
+### Inventory Valuation Method
 
 Select:
 
@@ -212,15 +80,6 @@ FIFO is:
 - Suitable for demo scenarios
 - Fully supported for production orders
 
----
-
-## Save
-
-Click:
-
-```text
-Save
-```
 
 ---
 
@@ -236,7 +95,7 @@ Inventory model       : FIFO
 
 ---
 
-## Validation
+### Validation
 
 Verify the new inventory model group appears in the list:
 
@@ -246,7 +105,7 @@ STD | Standard Manufacturing | FIFO
 
 ---
 
-## Purpose
+### Purpose
 
 This inventory model group will later be assigned to:
 
@@ -268,7 +127,7 @@ Inventory Closing
 
 ---
 
-## Inventory Flow
+### Inventory Flow
 
 ```text
 Purchase Order
@@ -286,9 +145,9 @@ Sales Order
 
 ---
 
-# Step 11 - Assign Storage Dimension Group
+## Step 2 - Assign Storage Dimension Group
 
-## Objective
+### Objective
 
 Use a standard Microsoft Storage Dimension Group for Kuettel Labs AG manufacturing products.
 
@@ -312,7 +171,7 @@ STD
 
 ---
 
-## Navigate
+### Navigate
 
 ```text
 Product information management
@@ -323,7 +182,7 @@ Product information management
 
 ---
 
-## Recommended Configuration
+### Recommended Configuration
 
 Instead of creating a custom storage dimension group, use the standard Microsoft group:
 
@@ -357,7 +216,7 @@ for our manufacturing demo. 【1-caa314】
 
 ---
 
-## Storage Hierarchy
+### Storage Hierarchy
 
 ```text
 Site      = CH01
@@ -373,7 +232,7 @@ CH01 (Bremgarten Plant)
 
 ---
 
-## Validation
+### Validation
 
 Verify that the following group exists:
 
@@ -391,7 +250,7 @@ Site, Warehouse
 
 ---
 
-## Why Use SiteWH?
+### Why Use SiteWH?
 
 Advantages:
 
@@ -408,7 +267,7 @@ Advantages:
 
 ---
 
-## Product Dimension Framework
+### Product Dimension Framework
 
 ```text
 Item Model Group (STD)
@@ -422,7 +281,7 @@ Released Product
 
 ---
 
-## Current Project Status
+### Current Project Status
 
 ```text
 ✅ KLAB Legal Entity
@@ -442,9 +301,9 @@ Released Product
 
 ---
 
-# Step 12 - Tracking Dimension Group
+## Step 3 - Tracking Dimension Group
 
-## Objective
+### Objective
 
 Assign a standard Microsoft tracking dimension group for Kuettel Labs AG manufacturing products.
 
@@ -464,11 +323,11 @@ For the KLAB manufacturing demo, we want:
 ✘ Serial Number Tracking
 ```
 
-The standard Microsoft tracking dimension group **Batch-CP** already provides this configuration and is available in the environment. 【1-ee54b2】
+The standard Microsoft tracking dimension group **Batch-CP** already provides this configuration and is available in the environment.
 
 ---
 
-## Navigate
+### Navigate
 
 ```text
 Product information management
@@ -479,7 +338,7 @@ Product information management
 
 ---
 
-## Recommended Tracking Dimension Group
+### Recommended Tracking Dimension Group
 
 Use the existing Microsoft tracking dimension group:
 
@@ -495,7 +354,7 @@ Batch - Coverage plan
 
 ---
 
-## Configuration
+### Configuration
 
 The Batch-CP group includes:
 
@@ -508,7 +367,7 @@ No additional configuration is required.
 
 ---
 
-## Why Use Batch-CP?
+### Why Use Batch-CP?
 
 Advantages:
 
@@ -538,7 +397,7 @@ Customer
 
 ---
 
-## Example
+### Example
 
 Raw material receipt:
 
@@ -561,7 +420,7 @@ Batch: FG2026-001
 ```
 ---
 
-## Product Dimension Framework
+### Product Dimension Framework
 
 ```text
 Item Model Group          : STD
@@ -571,7 +430,7 @@ Tracking Dimension Group  : Batch-CP
 
 ---
 
-## Expected Product Configuration
+### Expected Product Configuration
 
 Future released products should use:
 
@@ -583,7 +442,7 @@ Tracking Group          = Batch-CP
 
 ---
 
-## Current Project Status
+### Current Project Status
 
 ```text
 ✅ KLAB Legal Entity
@@ -602,11 +461,11 @@ Tracking Group          = Batch-CP
 ✅ Tracking Dimension Group Batch-CP
 ```
 ---
-# Step 13 - Create Item Groups
+## Step 4 - Create Item Groups
 
-## Objective
+### Objective
 
-Create Item Groups for Kuettel Labs AG before creating Released Products.
+Create Item Groups for Kuettel Labs AG before creating Released Products.  Every manufacturing item should belong to an Item Group.
 
 Item Groups are used to classify inventory items and drive:
 
@@ -619,11 +478,17 @@ Cost Accounting
 Financial Integration
 ```
 
-Every manufacturing item should belong to an Item Group.
-
+Without an Item Group, you may later get posting errors when:
+```text
+Purchase Order receipt
+Inventory adjustment
+Production BOM consumption
+Production order reporting
+Sales order invoicing
+```
 ---
 
-## Navigate
+### Navigate
 
 ```text
 Inventory management
@@ -634,7 +499,7 @@ Inventory management
 
 ---
 
-## Create Raw Material Item Group
+### Create Raw Material Item Group
 
 Click:
 
@@ -666,7 +531,7 @@ RAW-1002 Electronic Controller
 
 ---
 
-## Create Finished Goods Item Group
+### Create Finished Goods Item Group
 
 Click:
 
@@ -697,7 +562,7 @@ FG-1001 Smart Sensor
 
 ---
 
-## Expected Item Groups
+### Expected Item Groups
 
 ```text
 RM  Raw Materials
@@ -706,7 +571,7 @@ FG  Finished Goods
 
 ---
 
-## Inventory Classification
+### Inventory Classification
 
 ```text
 Raw Materials
@@ -722,7 +587,7 @@ FG
 
 ---
 
-## Manufacturing Structure
+### Manufacturing Structure
 
 ```text
 FG-1001 Smart Sensor
@@ -741,7 +606,7 @@ FG-1001  → FG
 
 ---
 
-## Validation
+### Validation
 
 Verify the Item Groups exist:
 
@@ -752,7 +617,7 @@ FG | Finished Goods
 
 ---
 
-## Why Create Item Groups First?
+### Why Create Item Groups First?
 
 Released Products require several foundational configurations:
 
@@ -767,9 +632,9 @@ Creating Item Groups first ensures products can be configured consistently and p
 
 ---
 
-# Step 14 - Create Released Products
+## Step 5 - Create Released Products
 
-## Objective
+### Objective
 
 Create the initial products for the Kuettel Labs AG manufacturing demo.
 
@@ -786,7 +651,7 @@ Costing
 
 ---
 
-## Product Master Data Prerequisites
+### Product Master Data Prerequisites
 
 Verify the following setup exists before creating products:
 
@@ -802,7 +667,7 @@ FG - Finished Goods
 
 ---
 
-## Navigate
+### Navigate
 
 ```text
 Product information management
@@ -812,7 +677,7 @@ Product information management
 
 ---
 
-# Create Product RAW-1001
+### Create Product RAW-1001
 
 Click:
 
@@ -829,7 +694,7 @@ Product type   : Item
 Product subtype: Product
 ```
 
-### Product Configuration
+#### Product Configuration
 
 Assign:
 
@@ -840,7 +705,7 @@ Storage Dimension Group  : SiteWH
 Tracking Dimension Group : Batch-CP
 ```
 
-### Units of Measure
+#### Units of Measure
 
 Recommended:
 
@@ -855,7 +720,7 @@ Save.
 
 ---
 
-# Create Product RAW-1002
+### Create Product RAW-1002
 
 Create:
 
@@ -866,7 +731,7 @@ Product type   : Item
 Product subtype: Product
 ```
 
-### Product Configuration
+#### Product Configuration
 
 Assign:
 
@@ -877,7 +742,7 @@ Storage Dimension Group  : SiteWH
 Tracking Dimension Group : Batch-CP
 ```
 
-### Units of Measure
+#### Units of Measure
 
 ```text
 Inventory unit : ea
@@ -890,7 +755,7 @@ Save.
 
 ---
 
-# Create Product FG-1001
+### Create Product FG-1001
 
 Create:
 
@@ -901,7 +766,7 @@ Product type   : Item
 Product subtype: Product
 ```
 
-### Product Configuration
+#### Product Configuration
 
 Assign:
 
@@ -912,7 +777,7 @@ Storage Dimension Group  : SiteWH
 Tracking Dimension Group : Batch-CP
 ```
 
-### Units of Measure
+#### Units of Measure
 
 ```text
 Inventory unit : ea
@@ -925,7 +790,7 @@ Save.
 
 ---
 
-# Manufacturing Structure
+## Manufacturing Structure
 
 ```text
 FG-1001 Smart Sensor
@@ -936,7 +801,7 @@ FG-1001 Smart Sensor
 
 ---
 
-# Item Group Assignment
+## Item Group Assignment
 
 ### Raw Materials
 
@@ -953,7 +818,7 @@ FG-1001 → FG
 
 ---
 
-# Standard Product Configuration
+## Standard Product Configuration
 
 All products should use:
 
@@ -972,7 +837,7 @@ Finished Goods = FG
 
 ---
 
-# Validation
+## Validation
 
 Verify the released products list contains:
 
@@ -984,7 +849,7 @@ FG-1001   Smart Sensor
 
 ---
 
-# Expected Inventory Hierarchy
+## Expected Inventory Hierarchy
 
 ```text
 Company: KLAB
@@ -998,9 +863,9 @@ Released Products
 
 ---
 
-# Step 15 - Create Product Categories
+## Step 6 - Create Product Categories
 
-## Objective
+### Objective
 
 Create product categories for Kuettel Labs AG to organize products and support reporting, purchasing, inventory management, and manufacturing.
 
@@ -1014,7 +879,7 @@ FG-1001   Smart Sensor
 
 ---
 
-## Why Product Categories?
+### Why Product Categories?
 
 Product categories help:
 
@@ -1029,7 +894,7 @@ Product Governance
 
 ---
 
-## Navigate
+### Navigate
 
 ```text
 Product information management
@@ -1040,7 +905,7 @@ Product information management
 
 ---
 
-## Create Category Hierarchy
+### Create Category Hierarchy
 
 Click:
 
@@ -1056,11 +921,15 @@ Name               : Kuettel Labs Product Categories
 Purpose            : Procurement
 ```
 
-Save.
+#### Associate Product Hierarchy
 
+Click:
+```Associate hierarchy type
+New
+```
 ---
 
-## Create Root Category
+### Create Root Category
 
 Create:
 
@@ -1076,7 +945,7 @@ Products
 
 ---
 
-## Create Raw Materials Category
+### Create Raw Materials Category
 
 Under:
 
@@ -1099,7 +968,7 @@ Products
 
 ---
 
-## Create Finished Goods Category
+### Create Finished Goods Category
 
 Under:
 
@@ -1122,7 +991,7 @@ Products
 
 ---
 
-## Final Category Structure
+### Final Category Structure
 
 ```text
 Products
@@ -1132,9 +1001,9 @@ Products
 
 ---
 
-## Assign Products to Categories
+### Assign Products to Categories
 
-### Raw Materials
+#### Raw Materials
 
 Assign:
 
@@ -1149,7 +1018,7 @@ to:
 Raw Materials
 ```
 
-### Finished Goods
+#### Finished Goods
 
 Assign:
 
@@ -1165,7 +1034,7 @@ Finished Goods
 
 ---
 
-## Product Classification Matrix
+### Product Classification Matrix
 
 | Product | Category |
 |----------|----------|
@@ -1175,7 +1044,7 @@ Finished Goods
 
 ---
 
-## Manufacturing Structure
+### Manufacturing Structure
 
 ```text
 FG-1001 Smart Sensor
@@ -1197,7 +1066,7 @@ Finished Goods
 
 ---
 
-## Validation
+### Validation
 
 Verify:
 
@@ -1211,7 +1080,7 @@ and all three products are assigned correctly.
 
 ---
 
-## Current Project Status
+### Current Project Status
 
 ```text
 ✅ KLAB Legal Entity
@@ -1240,3 +1109,162 @@ and all three products are assigned correctly.
 ```
 
 ---
+
+## Step 7 - # Inventory Adjustment (Opening Inventory)
+
+### Purpose
+
+Load opening inventory for raw materials before manufacturing.
+
+This inventory will be consumed during:
+
+```text
+Production Order Start
+Picking List Posting
+BOM Consumption
+```
+
+### Navigate
+
+```text
+Inventory management
+→ Journal entries
+→ Item journals
+→ Movement
+```
+
+### Add Inventory
+
+Create:
+
+```text
+Name         : MOV
+Description  : Inventory Movement
+Journal type : Movement
+Voucher series: Inve_1072
+```
+
+### RAW-1001
+
+```text
+Item number : RAW-1001
+Quantity    : 100
+
+Site        : CH01
+Warehouse   : MAIN
+Batch       : RM2026-001
+```
+
+---
+
+### RAW-1002
+
+```text
+Item number : RAW-1002
+Quantity    : 100
+
+Site        : CH01
+Warehouse   : MAIN
+Batch       : RM2026-002
+```
+
+---
+
+### Journal Header
+
+Configure:
+
+```text
+Offset account type : Ledger
+Offset account      : 140000
+```
+
+Save.
+
+---
+
+### Validate
+
+Click:
+
+```text
+Validate
+```
+
+Expected:
+
+```text
+Journal is OK.
+```
+
+---
+
+### Post
+
+Click:
+
+```text
+Post
+```
+
+Expected:
+
+```text
+Journal posted successfully.
+```
+
+---
+
+### Verify Inventory
+
+## Navigate
+
+```text
+Inventory management
+→ Inquiries and reports
+→ On-hand inventory
+```
+
+Verify:
+
+### RAW-1001
+
+```text
+Site      : CH01
+Warehouse : MAIN
+Batch     : RM2026-001
+Quantity  : 100
+```
+
+### RAW-1002
+
+```text
+Site      : CH01
+Warehouse : MAIN
+Batch     : RM2026-002
+Quantity  : 100
+```
+
+---
+
+### Result
+
+Inventory available for manufacturing:
+
+```text
+RAW-1001
+Batch RM2026-001
+Qty 100
+
+RAW-1002
+Batch RM2026-002
+Qty 100
+```
+
+These materials can now be consumed during:
+
+```text
+Production Order Start
+Picking List Posting
+BOM Consumption
+```

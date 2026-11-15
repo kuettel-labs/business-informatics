@@ -1,4 +1,4 @@
-# 01 Environment
+# 00 Environment
 
 Create a non-production Dynamics 365 Finance and Operations environment for the
 Kuettel Labs AG (KLAB) demo. Use the Power Platform admin center (PPAC) unless

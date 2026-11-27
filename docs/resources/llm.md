@@ -136,6 +136,7 @@ The following are current model pull names listed in the [Ollama library](https:
 
 - Llama: `llama3.3:70b`
 - Mistral: `ministral-3:14b`, `ministral-3:8b`, `mistral-small3.2:24b`, `mistral:7b`
+- Qwen: `qwen3:14b`, `qwen3:8b` — both work well with Odoo
 - Gemma: `gemma3:27b`
 - Yi: `yi:34b`, `yi:9b`, `yi:6b`, `yi-coder:9b`, `yi-coder:1.5b`
 - StableLM: `stablelm2:12b`, `stablelm2:1.6b`
@@ -145,7 +146,6 @@ The following are current model pull names listed in the [Ollama library](https:
 #### Reasoning
 
 - DeepSeek: `deepseek-v3.1:671b`, `deepseek-r1:671b`, `deepseek-r1:70b`, `deepseek-coder-v2:236b`, `deepseek-coder-v2:16b`
-- Qwen: `qwen3:235b`
 - Phi: `phi4-reasoning:14b`, `phi4:14b`, `phi4-mini:3.8b`
 
 #### Coding
@@ -159,7 +159,6 @@ The following are current model pull names listed in the [Ollama library](https:
 #### Small and edge-friendly
 
 - Llama: `llama3.2:1b`, `llama3.2:3b`
-- Qwen: `qwen3:0.6b`
 - Gemma: `gemma3:270m`, `gemma3:1b`, `gemma3n:e2b`, `gemma3n:e4b`
 - Mistral: `ministral-3:3b`
 - Falcon: `falcon3:10b`, `falcon3:7b`, `falcon3:3b`, `falcon3:1b`
@@ -172,12 +171,10 @@ The following are current model pull names listed in the [Ollama library](https:
 
 - Mixtral: `mixtral:8x22b`, `mixtral:8x7b`
 - Llama: `llama4:128x17b`, `llama4:16x17b`
-- Qwen: `qwen3:30b`
 
 #### Multimodal
 
 - Llama: `llama4:16x17b`, `llama4:128x17b`
-- Qwen: `qwen3-vl:8b`
 - Gemma: `gemma3:27b`
 
 ### Other Local Runtimes and Apps
@@ -245,6 +242,7 @@ These examples are Hugging Face repository IDs, not Ollama pull tags. Download a
 ## Standalone AI Assistants
 - [**ChatGPT**](https://chat.openai.com): OpenAI GPT models
 - [**Claude**](https://claude.ai): Anthropic Claude models
+- [**Qwen Chat**](https://chat.qwen.ai/c/guest): Alibaba Qwen models
 
 ## Productivity & Office
 ### [**Microsoft 365 Copilot**](https://www.microsoft.com/microsoft-365/copilot)

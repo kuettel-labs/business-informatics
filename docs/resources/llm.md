@@ -5,6 +5,10 @@
 - [Frontier / Flagship Models](#-frontier--flagship-models)
 - [Machine-Native Decision Models](#machine-native-decision-models)
 - [Open-Source Models](#-opensource-models)
+- [Local LLM Families](#local-llm-families)
+  - [Pullable Models by Category](#pullable-models-by-category)
+  - [Other Local Runtimes and Apps](#other-local-runtimes-and-apps)
+  - [Additional Model Families](#additional-model-families)
 - [Domain-Specialized Models](#-domainspecialized-models)
   - [Coding](#coding)
   - [Medical](#medical)
@@ -103,6 +107,104 @@
 - [Falcon](https://huggingface.co/tiiuae)
 - [GPT‑NeoX](https://github.com/EleutherAI)
 
+## Local LLM Families
+
+| Model Family | Developer | Typical Size | Best For | License |
+|--------------|-----------|--------------|----------|---------|
+| [Llama](https://ollama.com/library/llama3) | Meta | 1B–405B parameters | General chat, reasoning, coding, and instruction following | Llama Community License (model-specific restrictions) |
+| [Qwen](https://ollama.com/library/qwen3) | Alibaba | 0.5B–235B parameters | Multilingual chat, coding, reasoning, and multimodal tasks | Apache 2.0 or Qwen License (model-specific) |
+| [Mistral](https://ollama.com/library/mistral) | Mistral AI | 7B–24B parameters | General chat, coding, summarization, and efficient inference | Apache 2.0 for most open models |
+| [Mixtral](https://ollama.com/library/mixtral) | Mistral AI | 8×7B or 8×22B MoE variants | Efficient high-capacity chat, reasoning, and coding | Apache 2.0 |
+| [Gemma](https://ollama.com/library/gemma3) | Google | 1B–27B parameters | Lightweight chat, summarization, and on-device use | Gemma Terms of Use |
+| [Phi](https://ollama.com/library/phi3) | Microsoft | 1.5B–14B parameters | High-quality small-model reasoning and resource-efficient deployment | MIT |
+| [DeepSeek](https://ollama.com/library/deepseek-r1) | DeepSeek AI | 1.5B–671B parameters | Mathematical reasoning, coding, and self-hosted AI | DeepSeek open-model licenses (model-specific) |
+| [Yi](https://ollama.com/library/yi) | 01.AI | 6B–34B parameters | Bilingual English-Chinese chat and coding | Apache 2.0 for many releases |
+| [Falcon](https://ollama.com/library/falcon) | Technology Innovation Institute | 7B–180B parameters | General text generation and research | Apache 2.0 for Falcon 7B/40B/180B |
+| [StableLM](https://ollama.com/library/stablelm2) | Stability AI | 1.6B–12B parameters | Lightweight chat and text generation | Stability AI Community License for some releases |
+| [Granite](https://ollama.com/library/granite3.3) | IBM | 2B–34B parameters | Enterprise chat, coding, RAG, and tool use | Apache 2.0 for many Granite models |
+| [SmolLM](https://ollama.com/library/smollm2) | Hugging Face | 135M–1.7B parameters | Edge devices, embedded applications, and low-resource inference | Apache 2.0 |
+| [StarCoder](https://ollama.com/library/starcoder2) | Hugging Face / BigCode | 3B–15B parameters | Code completion and repository-level software development | BigCode OpenRAIL-M |
+| [CodeLlama](https://ollama.com/library/codellama) | Meta | 7B–70B parameters | Code generation, completion, and debugging | Llama 2 Community License |
+| [OpenHermes](https://huggingface.co/teknium) | Teknium / community | 7B–70B parameters, depending on base model | Instruction following and general-purpose chat | Depends on the base model |
+| [Nous Hermes](https://huggingface.co/NousResearch) | Nous Research | 7B–70B parameters, depending on base model | Instruction tuning, role-play, and reasoning | Depends on the base model |
+
+### Pullable Models by Category
+
+The following are current model pull names listed in the [Ollama library](https://ollama.com/library), checked on 2026-11-27. Run a listed name with `ollama pull <name>`. Each family has up to five distinct pull names across this section; a name may be repeated in another category when it fits more than one use. Tags and availability can change, and larger variants may require substantial memory.
+
+#### General-purpose chat and instruction following
+
+- Llama: `llama3.3:70b`
+- Mistral: `ministral-3:14b`, `ministral-3:8b`, `mistral-small3.2:24b`, `mistral:7b`
+- Qwen: `qwen3:14b`, `qwen3:8b` — both work well with Odoo
+- Gemma: `gemma3:27b`
+- Yi: `yi:34b`, `yi:9b`, `yi:6b`, `yi-coder:9b`, `yi-coder:1.5b`
+- StableLM: `stablelm2:12b`, `stablelm2:1.6b`
+- OpenHermes: `openhermes`, `openhermes:v2.5`, `openhermes:v2`
+- Nous Hermes: `nous-hermes2:34b`, `nous-hermes2:10.7b`, `nous-hermes2-mixtral:8x7b`
+
+#### Reasoning
+
+- DeepSeek: `deepseek-v3.1:671b`, `deepseek-r1:671b`, `deepseek-r1:70b`, `deepseek-coder-v2:236b`, `deepseek-coder-v2:16b`
+- Phi: `phi4-reasoning:14b`, `phi4:14b`, `phi4-mini:3.8b`
+
+#### Coding
+
+- Qwen: `qwen3-coder:480b`
+- Yi: `yi-coder:9b`, `yi-coder:1.5b`
+- Granite: `granite-code:34b`, `granite-code:20b`
+- StarCoder: `starcoder2:15b`, `starcoder2:7b`, `starcoder2:3b`
+- CodeLlama: `codellama:70b`, `codellama:34b`, `codellama:13b`, `codellama:7b`
+
+#### Small and edge-friendly
+
+- Llama: `llama3.2:1b`, `llama3.2:3b`
+- Gemma: `gemma3:270m`, `gemma3:1b`, `gemma3n:e2b`, `gemma3n:e4b`
+- Mistral: `ministral-3:3b`
+- Falcon: `falcon3:10b`, `falcon3:7b`, `falcon3:3b`, `falcon3:1b`
+- Phi: `phi4-mini`
+- Granite: `granite4:350m`, `granite4:1b`, `granite4:3b`
+- SmolLM: `smollm2:135m`, `smollm2:360m`, `smollm2:1.7b`
+- StableLM: `stablelm2:1.6b`, `stablelm2:12b`
+
+#### Mixture of experts (MoE)
+
+- Mixtral: `mixtral:8x22b`, `mixtral:8x7b`
+- Llama: `llama4:128x17b`, `llama4:16x17b`
+
+#### Multimodal
+
+- Llama: `llama4:16x17b`, `llama4:128x17b`
+- Gemma: `gemma3:27b`
+
+### Other Local Runtimes and Apps
+
+These tools can run or serve local model weights without using `ollama pull`. Supported architectures, formats, and hardware vary by tool and model.
+
+| Tool | What it does |
+|------|--------------|
+| [LM Studio](https://lmstudio.ai/) | Desktop model browser and local inference server; supports compatible GGUF models and other backends |
+| [llama.cpp](https://github.com/ggml-org/llama.cpp) | Cross-platform inference engine and server, especially for quantized GGUF models |
+| [GPT4All](https://www.nomic.ai/gpt4all) | Desktop app and library for running supported local models, with local document search |
+| [Jan](https://jan.ai/) | Desktop AI assistant with local model support and an OpenAI-compatible local API |
+| [LocalAI](https://localai.io/) | Self-hosted, OpenAI-compatible API supporting multiple local inference backends |
+| [KoboldCpp](https://github.com/LostRuins/koboldcpp) | Local inference server and UI for GGUF models |
+| [MLX LM](https://github.com/ml-explore/mlx-lm) | Inference and fine-tuning for Apple Silicon using Apple's MLX framework |
+| [text-generation-webui](https://github.com/oobabooga/text-generation-webui) | Browser-based interface with multiple model loaders and backends |
+| [vLLM](https://github.com/vllm-project/vllm) | High-throughput, self-hostable model server, commonly used with GPU hardware |
+
+### Additional Model Families
+
+These examples are Hugging Face repository IDs, not Ollama pull tags. Download and run them with a compatible runtime; check each model card for its license, access requirements, hardware needs, and supported inference backends.
+
+| Model Family | Developer | Example Model Repository | Best For |
+|--------------|-----------|--------------------------|----------|
+| [OLMo 2](https://huggingface.co/allenai) | Allen Institute for AI | [`allenai/OLMo-2-1124-7B-Instruct`](https://huggingface.co/allenai/OLMo-2-1124-7B-Instruct) | Open research and general-purpose instruction following |
+| [InternLM 3](https://huggingface.co/internlm) | Shanghai AI Laboratory | [`internlm/internlm3-8b-instruct`](https://huggingface.co/internlm/internlm3-8b-instruct) | Multilingual chat, reasoning, and coding |
+| [MiniCPM 3](https://huggingface.co/openbmb) | OpenBMB | [`openbmb/MiniCPM3-4B`](https://huggingface.co/openbmb/MiniCPM3-4B) | Compact chat and resource-constrained local use |
+| [Aya Expanse](https://huggingface.co/CohereForAI) | Cohere For AI | [`CohereForAI/aya-expanse-8b`](https://huggingface.co/CohereForAI/aya-expanse-8b) | Multilingual instruction following |
+| [Jais](https://huggingface.co/inceptionai) | Inception AI and MBZUAI | [`inceptionai/jais-13b-chat`](https://huggingface.co/inceptionai/jais-13b-chat) | Arabic-English chat and text generation |
+
 ## 🧪 Domain‑Specialized Models
 
 ### Coding
@@ -140,6 +242,7 @@
 ## Standalone AI Assistants
 - [**ChatGPT**](https://chat.openai.com): OpenAI GPT models
 - [**Claude**](https://claude.ai): Anthropic Claude models
+- [**Qwen Chat**](https://chat.qwen.ai/c/guest): Alibaba Qwen models
 
 ## Productivity & Office
 ### [**Microsoft 365 Copilot**](https://www.microsoft.com/microsoft-365/copilot)

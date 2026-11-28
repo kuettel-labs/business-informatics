@@ -40,6 +40,7 @@
 - [JustFood ERP (Aptean) – Food safety & traceability](https://www.aptean.com/solutions/erp/justfood)
 
 ## Dairy, Cheese, Milk
+- [CSB-System – ERP for food, beverage & chemicals](https://www.csb.com)
 - [Aptean Food & Beverage ERP – Compliance, batch processing, quality](https://www.aptean.com/solutions/erp/food-and-beverage)
 - [Foodware 365 – Food ERP on Microsoft Dynamics 365](https://www.foodware365.com)
 
